@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: Copyright 2016-2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * SPDX-FileCopyrightText: Copyright 2016-2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
  * SPDX-License-Identifier: MIT
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of this software
@@ -39,6 +39,7 @@ getCNTFRQ:							// Return: system counter clock frequency, in Hz
 	.global getCNTPCT
 	.type getCNTPCT, %function
 getCNTPCT:							// Return: low and high word
+  isb
   mrrc p15, 0, r0, r1, c14 			// Read 64-bit CNTPCT into r0 (low word) and r1 (high word)
   bx lr
 
