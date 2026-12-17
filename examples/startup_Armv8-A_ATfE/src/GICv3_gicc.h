@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: Copyright 2014-2025 Arm Limited and/or its affiliates <open-source-office@arm.com>
+ * SPDX-FileCopyrightText: Copyright 2014-2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
  * SPDX-License-Identifier: MIT
  *
  * Permission is hereby granted, free of charge, to any person obtaining a copy of this software
@@ -84,7 +84,7 @@ typedef enum
 {
     igrpEnable = (1 << 0),
     igrpEnableGrp1NS = (1 << 0),
-    igrpEnableGrp1S = (1 << 2)
+    igrpEnableGrp1S = (1 << 1)
 } ICC_IGRPBits_t;
 
 static inline void setICC_IGRPEN0_EL1(ICC_IGRPBits_t mode)
