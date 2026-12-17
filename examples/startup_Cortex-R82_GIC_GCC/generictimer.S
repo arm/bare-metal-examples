@@ -42,7 +42,7 @@ getCNTFRQ:							// Return: system counter clock frequency, in Hz
 	.type getCNTPCT, %function
 getCNTPCT:
   isb
-  mrs  x0, CNTPCT_EL0
+  mrs x0, CNTPCT_EL0
   ret
 
 
@@ -140,7 +140,7 @@ setCNTV_CVAL:
   // Returns the value of EL1 Virtual Compare Value Register (CNTV_CVAL_EL0)
 	.type getCNTV_CVAL, %function
 getCNTV_CVAL:
-  mrs  x0, CNTV_CVAL_EL0
+  mrs x0, CNTV_CVAL_EL0
   ret
 
 

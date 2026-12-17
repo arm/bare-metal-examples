@@ -88,7 +88,7 @@ SECTIONS
   __data_source = LOADADDR(.data);
   __data_size = __data_end - __data_start;
   __rw_data_end_in_rom = __code_end + __data_size;
-  
+
     .bss :
     {
         . = ALIGN(4);
