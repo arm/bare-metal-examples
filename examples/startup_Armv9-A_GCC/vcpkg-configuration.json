@@ -1,0 +1,13 @@
+{
+    "registries": [
+        {
+            "name": "arm",
+            "kind": "artifact",
+            "location": "https://artifacts.tools.arm.com/vcpkg-registry"
+        }
+    ],
+    "requires": {
+        "arm:debuggers/arm/armdbg": "6.12.0",
+        "arm:compilers/arm/aarch64-none-elf-gcc": "15.3.2"
+    }
+}

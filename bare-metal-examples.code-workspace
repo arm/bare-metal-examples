@@ -1,0 +1,40 @@
+{
+  "folders": [
+    {
+      "path": "examples/fireworks_Armv8-A_ATfE"
+    },
+    {
+      "path": "examples/fireworks_Armv8-A_GCC"
+    },
+    {
+      "path": "examples/fireworks_Armv9-A_ATfE"
+    },
+    {
+      "path": "examples/fireworks_Armv9-A_GCC"
+    },
+    {
+      "path": "examples/startup_Armv8-A_ATfE"
+    },
+    {
+      "path": "examples/startup_Armv8-A_GCC"
+    },
+    {
+      "path": "examples/startup_Armv9-A_ATfE"
+    },
+    {
+      "path": "examples/startup_Armv9-A_GCC"
+    },
+    {
+      "path": "examples/startup_Cortex-R52_GIC_ATfE"
+    },
+    {
+      "path": "examples/startup_Cortex-R52_GIC_GCC"
+    },
+    {
+      "path": "examples/startup_Cortex-R82_GIC_ATfE"
+    },
+    {
+      "path": "examples/startup_Cortex-R82_GIC_GCC"
+    }
+  ]
+}
